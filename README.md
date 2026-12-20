@@ -13,3 +13,10 @@ Software Engineer II @ Hazen.ai · Building games, tools, and real-time multipla
 </p>
 
 Tic-tac-toe where big blobs swallow small ones — built with a procedural 3D table, Cinemachine camera rig, tactile slingshot physics, and real-time WebSocket matchmaking powered by Cloudflare Durable Objects.
+
+## Unity Game Development Showcase
+
+A one-minute showcase of 20 Unity games, including arcade, physics, puzzle and 3D projects.
+
+[Download the trailer (MP4)](https://github.com/Sameer25-py/Sameer25-py/releases/download/unity-showcase/Sameer_Unity_GameDev_Trailer_16x9.mp4)
+
